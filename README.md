@@ -15,3 +15,6 @@ A Java Swing desktop application for managing cafe orders.
 ## Requirements
 - Java JDK 8 or higher
 - Eclipse IDE
+
+#Additional file link:
+https://drive.google.com/drive/folders/1RRaxO9e2MigUvLtCkyWenSBQ-sFjeCAl
